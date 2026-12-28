@@ -10,7 +10,7 @@
 <a href="https://massedcompute.com"><img src="https://img.shields.io/badge/Massed_Compute-C4783A?style=flat-square" alt="Massed Compute" /></a>
 <a href="https://github.com/Massed-Compute/gpu-benchmark"><img src="https://img.shields.io/badge/GPU_benches-C4783A?style=flat-square" alt="gpu-benchmark" /></a>
 <a href="https://www.youtube.com/@MassedCompute"><img src="https://img.shields.io/badge/YouTube-C4783A?style=flat-square" alt="YouTube" /></a>
-<a href="https://gcoolers.com"><img src="https://img.shields.io/badge/Gcoolers-C4783A?style=flat-square" alt="Gcoolers" /></a>
+<a href="https://shouldifreak.com"><img src="https://img.shields.io/badge/Should_I_Freak%3F-C4783A?style=flat-square" alt="Should I Freak?" /></a>
 <a href="https://gabemills.com"><img src="https://img.shields.io/badge/gabemills.com-C4783A?style=flat-square" alt="gabemills.com" /></a>
 </p>
 
@@ -54,6 +54,20 @@ I work at <a href="https://massedcompute.com">Massed Compute</a> on GPU cloud â€
 <img src="https://img.shields.io/badge/SGLang-C4783A?style=flat-square" alt="SGLang" />
 <img src="https://img.shields.io/badge/ComfyUI-C4783A?style=flat-square" alt="ComfyUI" />
 <img src="https://img.shields.io/badge/Homebrew-C4783A?style=flat-square" alt="Homebrew" />
+<img src="https://img.shields.io/badge/Next.js-C4783A?style=flat-square" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-C4783A?style=flat-square" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Vite-C4783A?style=flat-square" alt="Vite" />
+<img src="https://img.shields.io/badge/GSAP-C4783A?style=flat-square" alt="GSAP" />
+<img src="https://img.shields.io/badge/Playwright-C4783A?style=flat-square" alt="Playwright" />
+<img src="https://img.shields.io/badge/SQLite-C4783A?style=flat-square" alt="SQLite" />
+<img src="https://img.shields.io/badge/Godot-C4783A?style=flat-square" alt="Godot" />
+<img src="https://img.shields.io/badge/Unity-C4783A?style=flat-square" alt="Unity" />
+<img src="https://img.shields.io/badge/Blockbench-C4783A?style=flat-square" alt="Blockbench" />
+<img src="https://img.shields.io/badge/OpenSCAD-C4783A?style=flat-square" alt="OpenSCAD" />
+<img src="https://img.shields.io/badge/Xcode-C4783A?style=flat-square" alt="Xcode" />
+<img src="https://img.shields.io/badge/Wireshark-C4783A?style=flat-square" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Nmap-C4783A?style=flat-square" alt="Nmap" />
+<img src="https://img.shields.io/badge/WireGuard-C4783A?style=flat-square" alt="WireGuard" />
 </p>
 
 <p>
@@ -97,6 +111,17 @@ I work at <a href="https://massedcompute.com">Massed Compute</a> on GPU cloud â€
 <img src="https://img.shields.io/badge/SenseNova-C4783A?style=flat-square" alt="SenseNova" />
 <img src="https://img.shields.io/badge/Bonsai-C4783A?style=flat-square" alt="Bonsai" />
 <img src="https://img.shields.io/badge/HY3-C4783A?style=flat-square" alt="HY3" />
+<img src="https://img.shields.io/badge/Arete-C4783A?style=flat-square" alt="Arete" />
+<img src="https://img.shields.io/badge/Astrea-C4783A?style=flat-square" alt="Astrea" />
+<img src="https://img.shields.io/badge/Atlas_Coder-C4783A?style=flat-square" alt="Atlas Coder" />
+<img src="https://img.shields.io/badge/Bernini-C4783A?style=flat-square" alt="Bernini" />
+<img src="https://img.shields.io/badge/Clef-C4783A?style=flat-square" alt="Clef" />
+<img src="https://img.shields.io/badge/Inkling-C4783A?style=flat-square" alt="Inkling" />
+<img src="https://img.shields.io/badge/Jev-C4783A?style=flat-square" alt="Jev" />
+<img src="https://img.shields.io/badge/Kolibri-C4783A?style=flat-square" alt="Kolibri" />
+<img src="https://img.shields.io/badge/Laya-C4783A?style=flat-square" alt="Laya" />
+<img src="https://img.shields.io/badge/Nex-C4783A?style=flat-square" alt="Nex" />
+<img src="https://img.shields.io/badge/Xing-C4783A?style=flat-square" alt="Xing" />
 </p>
 
 <p>
@@ -120,7 +145,7 @@ I work at <a href="https://massedcompute.com">Massed Compute</a> on GPU cloud â€
 | [Massed Compute](https://massedcompute.com) | GPU cloud, recipes, marketplace, design |
 | [`gpu-benchmark`](https://github.com/Massed-Compute/gpu-benchmark) | public writeups on those GPUs |
 | [Massed Minute](https://www.youtube.com/@MassedCompute) | YouTube |
-| [Gcoolers](https://gcoolers.com) | Apple Silicon thermal governor |
+| [Should I Freak?](https://shouldifreak.com) | live 3D Earth and one score for how worried to be |
 | [gabemills.com](https://gabemills.com) | personal site |
 
 <br/>
